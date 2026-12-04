@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="/Kairos_app/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Kairós - Leitor Bíblico, Hinário e Escola Sabatina">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Kairós">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Kairós</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Preload de recursos críticos para download paralelo imediato -->
+  <link rel="preload" href="sqlite3.wasm" as="fetch" type="application/wasm" crossorigin="anonymous">
+  <link rel="preload" href="assets/fonts/AppSans-Regular.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+
+  <!-- Service Worker para habilitar Cross-Origin Isolation (COOP/COEP) no GitHub Pages para SQLite Wasm -->
+  <script src="coi-serviceworker.min.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #121212;
+      height: 100vh;
+    }
+  </style>
+</head>
+<body>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
