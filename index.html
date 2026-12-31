@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="/Kairos_app/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Kairós - Leitor Bíblico, Hinário e Escola Sabatina">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob: https://www.gstatic.com https://accounts.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://*.r2.dev https:; connect-src 'self' blob: data: https://*.supabase.co wss://*.supabase.co https://*.r2.dev https://accounts.google.com https://*.googleapis.com https://www.gstatic.com; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://accounts.google.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self';">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Kairós">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Kairós</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Preload de recursos críticos para download paralelo imediato -->
+  <link rel="preload" href="sqlite3.wasm" as="fetch" type="application/wasm" crossorigin="anonymous">
+  <link rel="preload" href="assets/fonts/AppSans-Regular.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+
+  <!-- Service Worker para habilitar Cross-Origin Isolation (COOP/COEP) no GitHub Pages para SQLite Wasm -->
+  <script src="coi-serviceworker.min.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #121212;
+      height: 100vh;
+    }
+  </style>
+</head>
+<body>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
